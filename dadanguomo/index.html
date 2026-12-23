@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大但国膜_国产高分子分离膜_工业水处理膜品牌</title>
+<meta name="description" content="大但国膜专注国产高分子分离膜与工业水处理膜研发生产，提供超滤膜、反渗透膜、纳滤膜整体解决方案，服务污水回用与零排放项目。">
+<meta name="keywords" content="大但国膜,国产分离膜,工业水处理膜,超滤膜,反渗透膜,膜组件">
+<meta name="author" content="大但国膜">
+<meta property="og:title" content="大但国膜_国产高分子分离膜_工业水处理膜品牌">
+<meta property="og:description" content="大但国膜，以国产高分子分离膜技术为核心，提供超滤膜、反渗透膜与膜系统集成方案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0e6f6a;
+  --brand-dark:#0a4f4c;
+  --brand-light:#e3f4f2;
+  --accent:#d98b2b;
+  --accent-light:#fdf1e0;
+  --ink:#16262b;
+  --ink-soft:#41575d;
+  --line:#d6e2e0;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(14,111,106,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3fb0a4 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;letter-spacing:-.5px;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.5px}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  font-size:1.1rem;padding:.35rem .7rem;border-radius:9px;cursor:pointer;line-height:1;
+}
+.nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.nav a{font-size:.92rem;color:var(--ink-soft);font-weight:600;position:relative;padding:.2rem 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--accent);transition:right .25s ease}
+.nav a:hover::after,.nav a:focus-visible::after{right:0}
+.nav a:hover{color:var(--brand-dark);text-decoration:none}
+.menu-open .nav{display:flex}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0a4f4c 0%,#0e6f6a 45%,#178d80 100%);
+  color:#e9f6f4;
+  padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(217,139,43,.32),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{
+  font-size:clamp(1.9rem,1rem + 3vw,3.05rem);
+  line-height:1.24;margin:.2rem 0 1rem;letter-spacing:.5px;color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p{font-size:1.03rem;color:#cdeae5;margin:0 0 1.5rem;max-width:36em}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);color:#eafaf7;font-size:.78rem;padding:.28rem .8rem;
+  border-radius:999px;margin-bottom:1rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#3a2205;box-shadow:0 10px 24px rgba(217,139,43,.34)}
+.btn-primary:hover{color:#2c1902}
+.btn-ghost{background:transparent;color:#eafffb;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.85rem .7rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:#ffe3b8;line-height:1.3}
+.stat span{font-size:.74rem;color:#c6e6e1;letter-spacing:.5px}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 24px 50px rgba(0,0,0,.22)}
+.hero-figure figcaption{font-size:.74rem;color:#b9ded9;padding:.55rem .8rem;background:rgba(0,0,0,.22)}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.42rem,1rem + 1.3vw,2.02rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-dark);letter-spacing:.3px}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-dark)}
+.lead{color:var(--ink-soft);margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(14,111,106,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d9d5}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:.4rem 0 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* 工艺/流程 */
+.process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{position:relative;background:var(--brand-light);border-radius:var(--radius);padding:1.3rem 1.1rem;border:1px solid #cbe6e2}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.85rem;left:1rem;background:var(--brand);color:#fff;
+  font-size:.74rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;letter-spacing:1px;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:.35rem 0 0}
+
+/* 产品筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-size:.85rem;font-weight:600;
+  padding:.38rem .95rem;border-radius:999px;cursor:pointer;transition:all .18s ease;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;outline:0;font-family:inherit;font-size:.9rem;width:11rem;color:var(--ink);background:transparent}
+.search-box button{background:var(--brand-light);border:0;color:var(--brand-dark);font-weight:700;font-size:.82rem;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand);color:#fff}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.product{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.product .thumb{aspect-ratio:16/10;background:#d9eeec;overflow:hidden}
+.product .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.product:hover .thumb img{transform:scale(1.06)}
+.product .body{padding:1.1rem 1.2rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.product .meta{font-size:.76rem;color:var(--accent);font-weight:800;letter-spacing:1px;margin-bottom:.35rem}
+.product h3{font-size:1.04rem}
+.product p{font-size:.9rem;color:var(--ink-soft);margin:.4rem 0 1rem}
+.like-row{display:flex;gap:.5rem;align-items:center;margin-top:auto}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-family:inherit;font-size:.82rem;
+  padding:.32rem .85rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--accent-light);border-color:var(--accent);color:#9a5b09}
+.fav-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.count-note{font-size:.82rem;color:var(--ink-soft);margin:.9rem 0 0}
+
+/* 案例 */
+.case-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.case{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case .body{padding:1.15rem 1.2rem 1.3rem}
+.case h3{font-size:1.02rem}
+.case p{font-size:.9rem;color:var(--ink-soft);margin:.45rem 0 0}
+
+/* 技术参数表 */
+.spec-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1rem .2rem;font-weight:700;color:var(--brand-dark);font-size:.95rem}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-soft)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover td{background:#f2faf9}
+
+/* 评论 / FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;flex:0 0 auto;transition:transform .25s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(130deg,#0a4f4c,#137a72);
+  color:#eafaf7;border-radius:22px;padding:2.6rem 2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:0 18px 40px rgba(10,79,76,.22);
+}
+.cta h2{color:#fff;margin-bottom:.6rem}
+.cta p{color:#c8e9e4;margin:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-form input{
+  flex:1 1 12rem;min-width:0;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a8d4ce}
+.cta-form button{flex:0 0 auto}
+
+/* footer */
+.site-footer{background:#0a2f2f;color:#b9d6d3;margin-top:3rem;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#eafaf7;font-size:.95rem;letter-spacing:1px;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#9fc3bf}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9d6d3}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#86aeaa;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 浮动按钮与提示 */
+.fab{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;display:flex;flex-direction:column;gap:.55rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  cursor:pointer;box-shadow:var(--shadow);font-size:1rem;font-family:inherit;transition:transform .2s ease,background .2s ease;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.to-top{opacity:0;pointer-events:none;transition:opacity .25s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1rem);z-index:90;
+  background:var(--ink);color:#eafaf7;font-size:.86rem;padding:.6rem 1.1rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:all .28s ease;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.products,.case-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:.2rem;padding:.6rem 0 .4rem}
+  .menu-open .nav{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:.7rem 1rem}
+  .grid-3,.grid-2,.products,.case-list,.steps,.grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:1.8rem 1.3rem;border-radius:16px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{justify-content:space-between}
+  .fab{right:.7rem;bottom:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="大但国膜 首页">
+      <span class="logo-mark">大但</span>
+      <span>大但国膜<small>国产品牌 · 分离膜制造</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌概览</a>
+      <a href="#process">工艺体系</a>
+      <a href="#products">膜产品</a>
+      <a href="#cases">应用案例</a>
+      <a href="#specs">技术参数</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">国产分离膜 · 工业水处理方向</span>
+      <h1 id="heroTitle">大但国膜，用<em>国产高分子分离膜</em>把每一滴工业用水用到位</h1>
+      <p>大但国膜深耕膜材料配方、膜丝纺制与膜组件封装，围绕超滤膜、反渗透膜、纳滤膜形成完整产品谱系，为工业园区中水回用、高盐废水减量与膜法零排放项目提供从选型、集成到运维的全周期支撑。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">查看膜产品系列</a>
+        <a class="btn btn-ghost" href="#contact">获取选型建议</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12 年</b><span>膜材料研发积累</span></div>
+        <div class="stat"><b>60+</b><span>膜组件型号覆盖</span></div>
+        <div class="stat"><b>99.6%</b><span>典型脱盐率表现</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=900&q=70" alt="大但国膜工业水处理膜组件生产线与水处理装置" width="900" height="600" loading="eager">
+      <figcaption>大但国膜膜组件封装车间与工业水处理装置现场</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">品牌概览</p>
+      <h2 id="aboutTitle">把膜材料做扎实，国产分离膜才有话语权</h2>
+      <p class="lead">大但国膜以国产分离膜的技术自主为出发点，把配方研究、纺丝工艺、组件封装与水处理系统集成放在同一条链条上推进。我们相信，工业水处理膜真正的竞争力，来自长期稳定的通量表现、可复现的出水水质，以及工程现场可维护的结构设计。</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <h3>膜材料自主研发</h3>
+        <p>大但国膜围绕聚偏氟乙烯、聚砜、聚酰胺等膜材料开展配方与亲水性改性研究，通过成膜动力学调控孔径分布，使超滤膜在含油、含悬浮物的复杂工业水质下仍能保持稳定通量，减少频繁化学清洗带来的运行损耗。</p>
+      </article>
+      <article class="card">
+        <h3>组件结构可维护</h3>
+        <p>工业水处理膜的更换成本往往集中在停机时间而非膜本身。大但国膜在膜组件端面密封、流道布置与曝气结构上做加固设计，支持单支拆装与在线清洗，让膜系统在长周期运行中更容易被现场团队管理。</p>
+      </article>
+      <article class="card">
+        <h3>工程化交付能力</h3>
+        <p>从水质分析、小试验证到中试放大，大但国膜的工程师参与项目前期判断，给出膜通量、回收率与清洗周期的建议区间，避免因选型偏激进导致反渗透膜与纳滤膜在实际工况中提前衰减。</p>
+      </article>
+    </div>
+
+    <div class="grid-2" style="margin-top:1.6rem">
+      <article class="card">
+        <h3>为什么选择大但国膜</h3>
+        <p>大但国膜不做只卖膜芯的生意。我们更愿意把膜性能与工艺参数放在一起讨论：进水浊度多少、COD 波动多大、是否需要阻垢与杀菌配套、清洗药剂是否兼容。把这些变量想清楚，国产高分子分离膜才能在项目里跑出应有的寿命。</p>
+        <p>同时也是出于供应稳定的考虑，大但国膜在膜丝纺制与组件封装环节保持自有产线，缩短交付周期，让改造项目与新建膜系统都能按节点推进。</p>
+      </article>
+      <article class="card">
+        <h3>我们服务的行业</h3>
+        <p>大但国膜的膜产品与膜系统方案已应用于钢铁、化工、电子、纺织印染、食品饮料与市政污水回用等方向。不同行业的结垢倾向、污染物组分与温度条件差异明显，因此每个项目我们都按进出水水质先做膜选型，再谈系统配置。</p>
+        <p>对于有零排放诉求的园区，大但国膜会结合纳滤膜分盐与反渗透膜浓缩路线，帮助把水量与盐量分开处理，降低末端蒸发结晶的负荷。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process" aria-labelledby="processTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">工艺体系</p>
+      <h2 id="processTitle">大但国膜的膜系统工程四步法</h2>
+      <p class="lead">膜系统能否长期稳定，取决于前期判断是否严谨。大但国膜把项目推进拆成四个可验证的环节，每一步都留下参数记录，便于后续运维复盘。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>水质诊断</h3>
+        <p>采集悬浮物、浊度、硬度、COD、电导与硅含量等指标，判断结垢与污染风险，为大但国膜膜型号选择提供依据。</p>
+      </article>
+      <article class="step">
+        <h3>小试选型</h3>
+        <p>在接近实际工况的温度与压力下测试超滤膜与反渗透膜的衰减曲线，确认通量与回收率的可行区间。</p>
+      </article>
+      <article class="step">
+        <h3>系统集成</h3>
+        <p>完成预处理、膜组件排布、加药与清洗系统配置，明确纳滤膜分盐或反渗透浓缩的工艺路线。</p>
+      </article>
+      <article class="step">
+        <h3>运行陪护</h3>
+        <p>记录压差、通量与清洗频率，配合现场团队调整运行参数，让工业水处理膜系统保持在设计工况。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="products" aria-labelledby="productsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">膜产品</p>
+      <h2 id="productsTitle">大但国膜膜产品系列与选型线索</h2>
+      <p class="lead">按工艺环节筛选，或直接输入关键词检索型号。点击产品卡片上的“点赞”和“收藏”，可以标记你关注的国产分离膜型号，方便与工程团队沟通。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="tags" role="group" aria-label="膜产品分类筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter=" ultrafiltration">超滤膜</button>
+        <button class="tag" data-filter="ro">反渗透膜</button>
+        <button class="tag" data-filter="nf">纳滤膜</button>
+        <button class="tag" data-filter="mbr">MBR 膜</button>
+      </div>
+      <div class="search-box">
+        <label for="productSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索膜产品</label>
+        <input type="search" id="productSearch" placeholder="搜索膜型号或关键词" autocomplete="off">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+    </div>
+
+    <div class="products" id="productList">
+      <article class="card product" data-cat="ultrafiltration" data-keys="超滤膜 中水回用 内压式 PVDF 大但国膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?auto=format&fit=crop&w=800&q=70" alt="大但国膜内压式超滤膜组件用于中水回用系统" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">超滤膜 · UF</p>
+          <h3>大但国膜 UF-80 内压式超滤膜</h3>
+          <p>适用于中水回用与反渗透前段保护，膜丝亲水改性后对悬浮物与胶体截留稳定，压差上升平缓，适合进水浊度波动较大的工业水处理场景。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="42" type="button">♡ 点赞 <span>42</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-cat="ro" data-keys="反渗透膜 脱盐 苦咸水 高盐废水 大但国膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="大但国膜反渗透膜元件用于工业脱盐与高盐废水减量" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">反渗透膜 · RO</p>
+          <h3>大但国膜 RO-4040 抗污染反渗透膜</h3>
+          <p>面向苦咸水脱盐与高盐废水浓缩设计，膜片流道优化后降低浓差极化，脱盐率表现稳定，适合电子与化工园区回用水制备。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="57" type="button">♡ 点赞 <span>57</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-cat="nf" data-keys="纳滤膜 分盐 软化 大但国膜 分离膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="大但国膜纳滤膜元件用于分盐与软化处理" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">纳滤膜 · NF</p>
+          <h3>大但国膜 NF-270 分盐纳滤膜</h3>
+          <p>针对硫酸盐与氯盐分离需求，兼顾二价离子截留与一价离子透过，常用于膜法分盐与硬度去除，减轻后续蒸发系统负担。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="31" type="button">♡ 点赞 <span>31</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-cat="mbr" data-keys="MBR膜 膜生物反应器 污水 大但国膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="大但国膜MBR膜组件应用于污水生物处理与出水回用" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">MBR 膜</p>
+          <h3>大但国膜 MBR-100 膜生物反应器组件</h3>
+          <p>采用加强型 PVDF 中空纤维，曝气结构帮助膜面自清洁，适用于污水站提标改造与分散式处理场景，出水可直接接入回用系统。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="38" type="button">♡ 点赞 <span>38</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-cat="ultrafiltration" data-keys="超滤膜 含油废水 耐污染 大但国膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&w=800&q=70" alt="大但国膜耐污染超滤膜用于含油废水处理" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">超滤膜 · UF</p>
+          <h3>大但国膜 UF-60 耐污染超滤膜</h3>
+          <p>面向含油与高悬浮物废水，膜孔分布均匀、耐化学清洗，适合作为工业水处理膜系统的前端单元，降低后续反渗透膜的污染负荷。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="26" type="button">♡ 点赞 <span>26</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-cat="ro" data-keys="反渗透膜 海水淡化 大通量 大但国膜">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70" alt="大但国膜大通量反渗透膜用于海水淡化与高回收率系统" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <p class="meta">反渗透膜 · RO</p>
+          <h3>大但国膜 RO-8040 大通量反渗透膜</h3>
+          <p>较高有效膜面积带来更紧凑的膜堆布置，适合用地紧张的改造项目；在高回收率运行策略下，帮助降低吨水能耗与泵组负荷。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="48" type="button">♡ 点赞 <span>48</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="count-note" id="countNote" aria-live="polite">当前展示 6 款膜产品，可按分类或关键词筛选。</p>
+  </div>
+</section>
+
+<section id="cases" aria-labelledby="casesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">应用案例</p>
+      <h2 id="casesTitle">国产分离膜在真实工况中的表现</h2>
+      <p class="lead">下面是三个有代表性的膜系统项目片段，覆盖中水回用、高盐废水减量与分盐工艺，说明大但国膜膜组件的选型逻辑与运行关注点。</p>
+    </div>
+    <div class="case-list">
+      <article class="card case">
+        <img src="https://images.unsplash.com/photo-1512923927402-a856e4da70a6?auto=format&fit=crop&w=800&q=70" alt="大但国膜中水回用膜系统在工业园区的应用现场" width="800" height="450" loading="lazy">
+        <div class="body">
+          <h3>园区中水回用膜系统升级</h3>
+          <p>某工业园区污水处理站出水浊度波动明显，原有膜组件压差上升较快。大但国膜通过调整前置超滤膜曝气强度与反洗周期，配合内压式超滤膜更换，膜系统跨膜压差恢复平稳，回用水量满足生产补水需求。</p>
+        </div>
+      </article>
+      <article class="card case">
+        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=70" alt="大但国膜反渗透膜在高盐废水减量项目中的浓缩系统" width="800" height="450" loading="lazy">
+        <div class="body">
+          <h3>高盐废水减量浓缩项目</h3>
+          <p>针对电导率较高的废水，项目采用大但国膜抗污染反渗透膜进行两级浓缩，减小末端蒸发结晶的进水量。运行中通过阻垢剂投加与产水背压控制，膜系统维持了较稳定的脱盐率与回收率。</p>
+        </div>
+      </article>
+      <article class="card case">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=70" alt="大但国膜纳滤膜分盐工艺在化工园区的应用" width="800" height="450" loading="lazy">
+        <div class="body">
+          <h3>化工废水分盐工艺验证</h3>
+          <p>在硫酸盐与氯盐混合体系中，大但国膜使用纳滤膜先行分离二价离子，再结合反渗透膜浓缩清液，改善了盐分回收路径。小试阶段记录了通量衰减与清洗恢复数据，为放大设计提供了依据。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="specs" aria-labelledby="specsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">技术参数</p>
+      <h2 id="specsTitle">大但国膜常用膜元件参数对照</h2>
+      <p class="lead">下表为典型工况下的参考参数，实际选型仍需结合进水水质、温度与运行回收率综合判断。工程团队可在方案阶段提供更详细的膜性能曲线。</p>
+    </div>
+    <div class="spec-scroll">
+      <table>
+        <caption>大但国膜膜元件典型参数对照（参考值）</caption>
+        <thead>
+          <tr>
+            <th scope="col">产品类别</th>
+            <th scope="col">代表型号</th>
+            <th scope="col">典型截留/脱盐表现</th>
+            <th scope="col">适用工艺环节</th>
+            <th scope="col">运行关注点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>超滤膜</td>
+            <td>UF-80 / UF-60</td>
+            <td>截留胶体与悬浮物</td>
+            <td>中水回用、反渗透预处理</td>
+            <td>反洗周期与曝气强度</td>
+          </tr>
+          <tr>
+            <td>反渗透膜</td>
+            <td>RO-4040 / RO-8040</td>
+            <td>脱盐率约 99.6%</td>
+            <td>脱盐、浓缩减量</td>
+            <td>阻垢投加与回收率控制</td>
+          </tr>
+          <tr>
+            <td>纳滤膜</td>
+            <td>NF-270</td>
+            <td>二价离子优先截留</td>
+            <td>分盐、软化</td>
+            <td>运行压力与温度窗口</td>
+          </tr>
+          <tr>
+            <td>MBR 膜</td>
+            <td>MBR-100</td>
+            <td>固液分离与生物截留</td>
+            <td>污水提标、分散处理</td>
+            <td>污泥浓度与膜面清洗</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2 id="faqTitle">关于大但国膜与国产分离膜的疑问</h2>
+      <p class="lead">点击问题展开查看说明。若还有其他选型与运维问题，可通过页面底部入口联系大但国膜工程团队。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">大但国膜的超滤膜和反渗透膜如何搭配使用？<span class="plus">+</span></button>
+        <div class="faq-a"><p>通常先由超滤膜去除悬浮物、胶体与大分子有机物，为反渗透膜提供稳定的进水条件，再通过反渗透膜完成脱盐或浓缩。搭配的关键是控制超滤出水浊度与 SDI 指标，并按进水水质确定反洗与化学清洗策略。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">国产高分子分离膜与进口膜在寿命上有差别吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>寿命更多取决于工况与运维，而不是单一品牌。大但国膜在膜材料配方与组件密封结构上持续改进，在合理预处理与清洗制度下，工业水处理膜可以保持长期稳定运行。建议以实际水质的小试数据作为判断依据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">膜系统压差上升过快，一般从哪里排查？<span class="plus">+</span></button>
+        <div class="faq-a"><p>先检查预处理是否失效，再看进水温度与回收率是否偏离设计值，随后确认清洗药剂与清洗方式是否匹配污染物类型。大但国膜建议把压差、通量与产水电导的趋势记录成曲线，便于判断是结垢、生物污染还是悬浮物沉积。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">纳滤膜分盐适合哪些废水体系？<span class="plus">+</span></button>
+        <div class="faq-a"><p>当废水中同时存在硫酸盐与氯盐，且希望通过膜法降低末端蒸发负荷时，纳滤膜分盐具有较好的适用性。大但国膜会在小试阶段确认一价与二价离子的分离表现，再决定纳滤膜与反渗透膜的串联方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">改造项目能否沿用原有膜壳与管路？<span class="plus">+</span></button>
+        <div class="faq-a"><p>多数情况下可以在核对尺寸、接口与耐压条件后沿用原有膜壳与管路。大但国膜会先确认膜元件长度、直径与端面密封形式，再评估泵组扬程与保安过滤器是否需要同步调整，以减少改造停机时间。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="contactTitle">把你的水质数据交给大但国膜</h2>
+        <p>留下项目方向与联系方式，大但国膜工程团队将结合进水水质与运行目标，给出超滤膜、反渗透膜或纳滤膜的选型参考，并说明膜系统集成与清洗配套建议。</p>
+      </div>
+      <form class="cta-form" id="contactForm" novalidate>
+        <label for="contactInput" style="position:absolute;left:-9999px">联系方式</label>
+        <input type="text" id="contactInput" placeholder="手机号或邮箱" required>
+        <button class="btn btn-primary" type="submit">提交需求</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="wrap">
+    <h2 id="footerTitle" style="position:absolute;left:-9999px">大但国膜页脚信息</h2>
+    <div class="footer-grid">
+      <div>
+        <h3>大但国膜</h3>
+        <p>专注国产高分子分离膜与工业水处理膜的研发、制造与应用服务，围绕超滤膜、反渗透膜、纳滤膜与 MBR 膜构建完整产品体系，服务污水回用、分盐与零排放项目。</p>
+      </div>
+      <div>
+        <h3>膜产品</h3>
+        <ul>
+          <li><a href="#products">超滤膜系列</a></li>
+          <li><a href="#products">反渗透膜系列</a></li>
+          <li><a href="#products">纳滤膜系列</a></li>
+          <li><a href="#products">MBR 膜组件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>应用方向</h3>
+        <ul>
+          <li><a href="#cases">中水回用系统</a></li>
+          <li><a href="#cases">高盐废水减量</a></li>
+          <li><a href="#cases">膜法分盐工艺</a></li>
+          <li><a href="#specs">膜元件参数对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系大但国膜</h3>
+        <ul>
+          <li>服务热线：400-000-0000</li>
+          <li>邮箱：service@dadanguomo.cn</li>
+          <li>地址：工业园膜材料产业园</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大但国膜 · 国产分离膜与工业水处理膜解决方案</span>
+      <span>页面更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="copyLink" title="复制链接" aria-label="复制当前页面链接">⧉</button>
+  <button type="button" class="to-top" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"大但国膜",
+  "url":"https://www.dadanguomo.cn/",
+  "description":"大但国膜专注国产高分子分离膜与工业水处理膜研发制造，提供超滤膜、反渗透膜、纳滤膜及膜系统集成方案。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["国产分离膜","工业水处理膜","超滤膜","反渗透膜","纳滤膜","膜组件"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"售后服务",
+    "telephone":"400-000-0000",
+    "email":"service@dadanguomo.cn",
+    "availableLanguage":"中文"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大但国膜",
+  "inLanguage":"zh-CN",
+  "url":"https://www.dadanguomo.cn/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dadanguomo.cn/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var header = document .querySelector('.site-header');
+  navToggle.addEventListener('click', function(){
+    var open = header.classList.toggle('menu-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.querySelectorAll('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      header.classList.remove('menu-open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 产品筛选 + 搜索 */
+  var tags = document.querySelectorAll('.tag');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productList .product'));
+  var input = document.getElementById('productSearch');
+  var countNote = document.getElementById('countNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var keys = (card.getAttribute('data-keys') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat.indexOf(currentFilter.trim()) !== -1);
+      var kwOk = !kw || keys.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyResult');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.id = 'emptyResult';
+        empty.innerHTML = '没有匹配到对应的膜产品，试试“超滤膜”“反渗透膜”“纳滤膜”或“分盐”等关键词。';
+        document.getElementById('productList').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    countNote.textContent = '当前展示 ' + visible + ' 款膜产品' + (kw ? '（关键词：' + input.value.trim() + '）' : '') + '，可按分类或关键词筛选。';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选膜产品');
+  });
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      btn.firstChild.nodeValue = on ? '♥ 已点赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该膜产品型号' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 联系表单 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('contactInput').value.trim();
+    if(!v){
+      showToast('请先填写手机号或邮箱');
+      return;
+    }
+    showToast('需求已记录，大但国膜工程团队将尽快联系你');
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
