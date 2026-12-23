@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>艺术倮休照_人像摄影作品_写真影像记录</title>
+<meta name="description" content="艺术倮休照主题影像记录，汇集人像摄影作品、拍摄方案、光影解析与创作者漫谈，呈现情绪表达与影像细节的完整脉络。">
+<meta name="keywords" content="艺术倮休照,人像摄影,写真影像,光影作品">
+<meta name="author" content="艺术倮休照">
+<meta property="og:title" content="艺术倮休照_人像摄影作品_写真影像记录">
+<meta property="og:description" content="艺术倮休照主题影像记录，汇集人像摄影作品、拍摄方案、光影解析与创作者漫谈。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#48566a;
+  --paper:#f6f7f9;
+  --card:#ffffff;
+  --brand:#2f6d8f;
+  --brand-deep:#1f4d66;
+  --brand-light:#8fb8cb;
+  --accent:#c98a5b;
+  --line:#dfe5eb;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+  --shadow-hover:0 14px 36px rgba(27,36,48,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--ink);
+  color:#dfe7ef;
+  font-size:.82rem;
+  padding:.5rem 4vw;
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.topbar span{opacity:.85;}
+.topbar a{color:#e9f1f7;}
+
+/* 头部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.75rem 4vw;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:var(--ink-soft);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  font-size:.92rem;color:var(--ink-soft);font-weight:600;
+  padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4d66 0%,#2f6d8f 48%,#3f7f9c 100%);
+  color:#eaf2f7;
+  padding:clamp(3rem,7vw,6rem) 4vw clamp(3.4rem,8vw,6.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;
+  border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(201,138,91,.5),rgba(201,138,91,0) 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{
+  font-style:normal;color:#f5cfa6;border-bottom:3px solid rgba(245,207,166,.5);
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.12rem);color:#d8e6ef;max-width:36em;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;border:2px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#2a1c10;}
+.btn-primary:hover{background:#e0a172;color:#2a1c10;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(234,242,247,.6);color:#eaf2f7;}
+.btn-ghost:hover{background:rgba(234,242,247,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.82rem;color:#cfe1ec;margin-top:.7rem;}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 4vw;}
+.container{max-width:1180px;margin:0 auto;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.2em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{
+  font-size:clamp(1.45rem,2.6vw,2.05rem);margin:0 0 .6rem;line-height:1.35;letter-spacing:.01em;
+}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);margin:0 0 .5rem;line-height:1.45;}
+.sec-head p{color:var(--ink-soft);max-width:52em;margin:0;}
+
+/* 筛选区 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:380px;}
+.search-box input{
+  width:100%;padding:.62rem 2.4rem .62rem .95rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,109,143,.16);}
+.search-box .ico{position:absolute;right:.95rem;top:50%;transform:translateY(-50%);color:var(--brand-light);}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:600;transition:.22s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* 作品网格 */
+.grid{
+  display:grid;gap:clamp(1rem,2.2vw,1.6rem);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .28s ease,box-shadow .28s ease;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.card .thumb{position:relative;overflow:hidden;background:#e7eef3;}
+.card .thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,48,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.05em;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.meta-row{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-muted,#6d7b8c);
+}
+.actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  background:#f2f5f8;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .72rem;font-size:.8rem;color:var(--ink-soft);display:inline-flex;
+  align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{background:#e6eef4;color:var(--brand-deep);}
+.icon-btn.liked{background:#fdece2;border-color:#e9b590;color:#a85a26;}
+.icon-btn.saved{background:#e6f0f5;border-color:#a6c9d9;color:var(--brand-deep);}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 文案双栏 */
+.split{
+  display:grid;gap:clamp(1.4rem,3.5vw,2.8rem);grid-template-columns:1.05fr .95fr;align-items:start;
+}
+.prose p{margin:0 0 1rem;color:var(--ink-soft);}
+.prose strong{color:var(--ink);}
+.figure-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);
+}
+.figure-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.figure-card figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-light);margin:0;}
+.timeline li{list-style:none;position:relative;margin-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline .when{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.06em;}
+.timeline h3{margin:.2rem 0 .35rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 数据条 */
+.stats{
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem clamp(1rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.stat{text-align:center;}
+.stat .num{font-size:clamp(1.6rem,3.2vw,2.2rem);font-weight:800;color:var(--brand-deep);line-height:1.2;}
+.stat .label{font-size:.85rem;color:var(--ink-soft);letter-spacing:.05em;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3f7fa;}
+.faq-q .arrow{color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 评论 */
+.comment-item{
+  display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 42px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.comment-item .who{font-weight:700;font-size:.92rem;}
+.comment-item .time{font-size:.76rem;color:#7d8b9a;margin-left:.5rem;font-weight:400;}
+.comment-item p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem;}
+
+/* 投稿/表单弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,38,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-soft);font-size:.92rem;}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-soft);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcfd;
+}
+.modal textarea{min-height:90px;resize:vertical;}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.4rem;
+  color:var(--ink-soft);line-height:1;
+}
+.modal-foot{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;}
+.modal-foot .btn{padding:.55rem 1.2rem;font-size:.9rem;}
+.btn-ghost-dark{border-color:var(--line);color:var(--ink-soft);}
+.btn-ghost-dark:hover{background:#f0f4f7;color:var(--ink);text-decoration:none;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;z-index:90;
+  box-shadow:0 8px 20px rgba(47,109,143,.42);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* footer */
+footer.site-footer{
+  background:var(--ink);color:#c6d2de;padding:clamp(2.4rem,5vw,3.6rem) 4vw 1.6rem;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;
+  display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));
+}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.05em;}
+footer p{font-size:.86rem;margin:0 0 .5rem;color:#a9b8c7;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.42rem;}
+footer a{color:#c6d2de;font-size:.86rem;}
+footer a:hover{color:#fff;}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.78rem;color:#8fa0b1;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .topbar{font-size:.75rem;}
+  .tools{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  section{padding:2.2rem 5vw;}
+  .to-top{right:.8rem;bottom:.9rem;}
+}
+@media (max-width:480px){
+  .logo small{display:none;}
+  .hero{padding-top:2.4rem;}
+  .actions{flex-wrap:wrap;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>艺术倮休照 · 影像记录与光影笔记</span>
+  <span>更新于 2026 年 12 月 3 日 · <a href="#contact">联系我们</a></span>
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <div class="logo">
+      <span class="dot" aria-hidden="true"></span>
+      <span>艺术倮休照<small>ART LUOXIU PHOTO</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#concept">创作理念</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#timeline">影像纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">投稿合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">艺术倮休照：在光影之间，留存<em>一帧未说完的情绪</em></h1>
+        <p class="lead">艺术倮休照关注人像影像中的叙事性与情绪张力，从构图、色温到布光的每一次细微选择，都为让画面更接近被拍摄者真实的状态。这里汇集了可查阅的作品档案、拍摄方案与创作者手记。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像作品</a>
+          <a class="btn btn-ghost" href="#concept">了解创作理念</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/luoxiu-hero/800/600" alt="艺术倮休照主题人像摄影，侧逆光下的半身肖像，背景为柔和虚化的灰蓝墙面" width="800" height="600" loading="eager">
+        <figcaption>艺术倮休照 · 侧逆光半身肖像，2026 年冬季主题组照</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="works-title">艺术倮休照作品档案</h2>
+        <p>以下作品按主题标签整理，可搜索关键词或点击标签筛选。每件作品都附有拍摄手记片段，记录光线、色彩与情绪之间的取舍过程。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索艺术倮休照作品</label>
+          <input type="search" id="searchInput" placeholder="搜索作品名称 / 主题 / 拍摄地点…" autocomplete="off">
+          <span class="ico" aria-hidden="true">⌕</span>
+        </div>
+        <div class="tags" role="group" aria-label="作品标签筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="人像">人像</button>
+          <button class="tag-btn" data-tag="光影">光影</button>
+          <button class="tag-btn" data-tag="纪实">纪实</button>
+          <button class="tag-btn" data-tag="静物">静物</button>
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-tag="人像" data-keywords="晨雾 肖像 侧光 半身">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-01/720/495" alt="艺术倮休照作品：晨雾中的侧光人像，人物微侧身，逆光勾勒发丝轮廓" width="720" height="495" loading="lazy">
+            <span class="badge">人像</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾侧光肖像</h3>
+            <p>清晨薄雾降低了光线硬度，侧逆光保留发丝轮廓，脸部仅以反光板补足最低层次，画面保持安静而克制。</p>
+            <div class="meta-row">
+              <span>2026 · 户外</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="128" aria-label="点赞">♥ <span>128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="光影" data-keywords="窗格 阴影 室内 几何">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-02/720/495" alt="艺术倮休照作品：室内窗格投下的几何阴影落在地面与人物肩部" width="720" height="495" loading="lazy">
+            <span class="badge">光影</span>
+          </div>
+          <div class="card-body">
+            <h3>窗格几何光</h3>
+            <p>利用旧木窗构成的栅格光斑，让阴影本身成为构图主体，人物只占据画面右下三分区，留白承担情绪。</p>
+            <div class="meta-row">
+              <span>2026 · 室内</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="96" aria-label="点赞">♥ <span>96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-keywords="街头 抓拍 雨天 反光">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-03/720/495" alt="艺术倮休照作品：雨天街头抓拍，积水倒影映出行人与招牌光影" width="720" height="495" loading="lazy">
+            <span class="badge">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜积水倒影</h3>
+            <p>雨后路面形成的镜面把原本杂乱的城市元素压缩成色块，采用低角度贴近水面，等待行人与光斑交汇的一瞬。</p>
+            <div class="meta-row">
+              <span>2026 · 街头</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="154" aria-label="点赞">♥ <span>154</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="静物" data-keywords="器物 质感 台面 柔光">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-04/720/495" alt="艺术倮休照作品：柔光下的陶制器物静物，台面纹理清晰" width="720" height="495" loading="lazy">
+            <span class="badge">静物</span>
+          </div>
+          <div class="card-body">
+            <h3>器物与质感</h3>
+            <p>以大面积柔光箱压出一层低反差，再用一束窄光强调釉面转折，让材质成为静物画面中真正的主角。</p>
+            <div class="meta-row">
+              <span>2026 · 台面</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="71" aria-label="点赞">♥ <span>71</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人像" data-keywords="双人 情绪 对视 柔光">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-05/720/495" alt="艺术倮休照作品：双人情绪人像，柔光下两人侧身相对，眼神交错" width="720" height="495" loading="lazy">
+            <span class="badge">人像</span>
+          </div>
+          <div class="card-body">
+            <h3>对视的双人像</h3>
+            <p>双人关系的难点在于视线落点。用同一台柔光模拟窗光，让人物在放松谈话中自然形成对视，避免摆拍痕迹。</p>
+            <div class="meta-row">
+              <span>2026 · 室内</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="112" aria-label="点赞">♥ <span>112</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="光影" data-keywords="黄昏 逆光 剪影 暖调">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/luoxiu-06/720/495" alt="艺术倮休照作品：黄昏逆光剪影，人物轮廓被暖色余晖勾勒" width="720" height="495" loading="lazy">
+            <span class="badge">光影</span>
+          </div>
+          <div class="card-body">
+            <h3>黄昏剪影</h3>
+            <p>日落前二十分钟的色温最暖。故意放弃暗部细节，只保留轮廓与天色渐变，让画面具备更明确的抒情基调。</p>
+            <div class="meta-row">
+              <span>2026 · 户外</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="139" aria-label="点赞">♥ <span>139</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关作品，试试更换关键词，或切换为“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- 创作理念 -->
+  <section id="concept" aria-labelledby="concept-title" style="background:#eef3f7;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Concept</span>
+        <h2 id="concept-title">艺术倮休照的创作理念</h2>
+        <p>影像的价值不在于复刻外貌，而在于保留那一刻难以言说的状态。以下是贯穿艺术倮休照系列的几条基本判断。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p><strong>先有情绪，再谈构图。</strong>一次拍摄开始之前，先花时间了解被拍摄者近期的生活节奏与心情起伏。氛围判断清楚之后，机位、焦段与光线方向才有意义；否则再工整的构图也只是空壳。</p>
+          <p><strong>光线是最省力的造型语言。</strong>相比堆叠道具，艺术倮休照更倾向用一束方向明确的光塑造体积。侧逆光用于分离主体与背景，柔和的顶光用于压低反差，窄光则用来点亮局部质感。光线一旦确定，整组照片的基调也就定了。</p>
+          <p><strong>克制的色彩关系。</strong>画面通常控制在两到三个色相之内，以灰蓝、雾白、暖棕相互衬托。降低饱和度并非为了追求所谓的高级感，而是让注意力回到人物本身的表情与肌理。</p>
+          <p><strong>留白承担叙事。</strong>不把画面塞满，是艺术倮休照系列中反复出现的选择。大面积的空白背景既提供呼吸感，也让观看者的想象有落脚之处。很多时候，人物偏离中心、望向画外的位置，比居中的正面特写更能说清楚情绪。</p>
+          <p>这些判断并不构成规则，更多是长期拍摄中形成的偏好。它们让不同年份的作品之间保持可辨识的连续性，也让每一次新的合作都有可以展开的讨论起点。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://picsum.photos/seed/luoxiu-concept/760/570" alt="艺术倮休照创作过程记录：工作室内的柔光布置与测光现场" width="760" height="570" loading="lazy">
+          <figcaption>工作室内的布光测试，主灯与反光板的位置调整约需四十分钟。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄流程 -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="process-title">一次艺术倮休照拍摄的完整流程</h2>
+        <p>从沟通到成片交付，通常需要两到三周。流程透明有助于双方在拍摄前建立稳定预期，也能减少现场的反复尝试。</p>
+      </div>
+      <div class="stats" style="margin-bottom:2rem;">
+        <div class="stat"><div class="num">3</div><div class="label">阶段沟通会</div></div>
+        <div class="stat"><div class="num">2–4</div><div class="label">小时单次拍摄</div></div>
+        <div class="stat"><div class="num">60+</div><div class="label">年均组照项目</div></div>
+        <div class="stat"><div class="num">10–15</div><div class="label">工作日成片周期</div></div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>01 · 前期沟通与主题确认</h3>
+            <p>通过文字与语音了解拍摄动机，梳理出关键词与参考影像方向，形成一页纸的拍摄方案，明确服装、场地与时间安排。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>02 · 场地勘景与布光测试</h3>
+            <p>提前到现场确认自然光进入的时段与角度，必要时携带小型灯具补光。测试阶段会拍摄少量样张，用于确定色温与曝光基准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>03 · 现场拍摄与情绪引导</h3>
+            <p>拍摄过程保持低压力节奏，以对话和简单动作引导替代复杂的姿势指令。每完成一个主题会即时回看，确认表情与构图方向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>04 · 选片与调色交付</h3>
+            <p>初选后进行统一调色，保持同组照片的色温与反差一致。交付包含高清成片、竖版裁切与适合分享的轻量版本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像纪事 -->
+  <section id="timeline" aria-labelledby="timeline-title" style="background:#eef3f7;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="timeline-title">艺术倮休照影像纪事</h2>
+        <p>记录系列项目的推进节点、展览参与与公开分享活动，方便持续关注影像档案的更新节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="when">2026 年 11 月</span>
+          <h3>冬季主题组照开拍</h3>
+          <p>以“低色温”为核心约束，计划完成六组室内外兼顾的肖像作品，首组已在城郊旧厂房完成拍摄。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 9 月</span>
+          <h3>影像手记专栏上线</h3>
+          <p>公开分享布光草图与拍摄参数思路，重点讨论如何用最小器材完成方向明确的光线造型。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 6 月</span>
+          <h3>雨季街头纪实计划</h3>
+          <p>连续四周在雨天拍摄城市反光与行人剪影，最终整理出四十余张纪实作品，形成独立的小型专题。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 3 月</span>
+          <h3>春季双人像合作</h3>
+          <p>与两组创作者合作完成双人情绪人像，探索如何在保持画面简洁的前提下呈现人物之间的张力。</p>
+        </li>
+        <li>
+          <span class="when">2025 年 12 月</span>
+          <h3>年度影像档案整理</h3>
+          <p>对全年作品进行归类与重制，统一色温标准，并补充完整的拍摄手记文字，形成可检索的作品档案。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 评论与互动 -->
+  <section id="voice" aria-labelledby="voice-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voice-title">关于艺术倮休照的读者反馈</h2>
+        <p>来自合作者与关注者的真实留言，内容涉及拍摄体验、作品讨论与流程建议。</p>
+      </div>
+      <div id="commentList">
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">李</div>
+          <div>
+            <div class="who">李知远<span class="time">2026-11-20</span></div>
+            <p>第一次参与这类主题拍摄，最意外的是前期沟通占了很大比重。现场反而很放松，成片的情绪比我预期的更准确。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="who">陈叙白<span class="time">2026-11-12</span></div>
+            <p>很喜欢雨天街头那一组，积水倒影的处理让整条街变得安静。看过手记才知道低角度等待了很久。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <div class="who">周予安<span class="time">2026-10-30</span></div>
+            <p>色彩控制得很克制，灰蓝与暖棕的搭配看着舒服。调色说明如果能再多一些参数细节就更好了。</p>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="icon-btn" id="loadComment">展开更多留言</button>
+        <button class="icon-btn" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#eef3f7;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">艺术倮休照常见问答</h2>
+        <p>以下是参与拍摄与作品使用过程中被问到最多的问题，点击标题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄前需要准备哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>通常只需要准备两到三套服装与基本妆面，并提前告知希望呈现的情绪方向。场地、时间与光线评估由我方负责协调，服装建议会在方案阶段一并给出。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片可以用于个人社交平台吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以。交付时会同时提供适合压缩上传的版本。若涉及商业用途或二次创作，请在拍摄前明确说明，以便在授权范围内沟通具体细节。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到阴雨天还能正常拍摄吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以调整方案。阴天的散射光本身适合低反差的人像，若雨势较大则优先改为室内或半室外场景，并在拍摄前一日确认替代场地。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一组主题大概会产出多少张成片？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>视主题复杂度而定，通常在二十分钟到三十张之间。选片阶段会先筛出完整度较高的部分，再按同组色调统一调整，避免风格割裂。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否接受作品投稿与合作？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>接受。欢迎通过页脚的投稿入口提交作品信息或合作意向，我们会在收到后三个工作日内回复，并说明后续的评估与安排方式。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-grid">
+    <div>
+      <h4>艺术倮休照</h4>
+      <p>以人像摄影与光影记录为核心的影像档案，持续整理主题组照、拍摄手记与创作方法。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#concept">创作理念</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与方式</h4>
+      <ul>
+        <li><a href="#contact" id="openSubmit">投稿入口</a></li>
+        <li><a href="#voice">读者反馈</a></li>
+        <li><a href="#timeline">影像纪事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系信息</h4>
+      <p>合作邮箱：hello@luoxiu-art.example</p>
+      <p>工作时间：周一至周六 10:00–19:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 艺术倮休照 · 保留所有权利</span>
+    <span>页面内容仅用于影像作品展示与主题交流</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭窗口">×</button>
+    <h3 id="submitTitle">投稿与合作入口</h3>
+    <p>提交作品信息或合作意向，我们会在三个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="subName">称呼</label>
+      <input type="text" id="subName" placeholder="请输入您的称呼" required>
+      <label for="subMail">联系方式</label>
+      <input type="email" id="subMail" placeholder="邮箱地址" required>
+      <label for="subMsg">投稿说明</label>
+      <textarea id="subMsg" placeholder="简单描述作品主题、拍摄时间或合作需求"></textarea>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-ghost-dark" id="modalCancel">取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"艺术倮休照",
+  "description":"艺术倮休照主题影像记录，汇集人像摄影作品、拍摄方案、光影解析与创作者手记。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "keywords":["艺术倮休照","人像摄影","光影作品","写真影像"],
+  "publisher":{"@type":"Organization","name":"艺术倮休照"}
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okTag=(currentTag==='全部'||tag===currentTag);
+      var okSearch=(q===''||kw.indexOf(q)>-1);
+      var show=okTag&&okSearch;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyNote.style.display=shown===0?'block':'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        n=n-1;
+        btn.classList.remove('liked');
+        btn.setAttribute('data-count',n);
+      }else{
+        n=n+1;
+        btn.classList.add('liked');
+        btn.setAttribute('data-count',n);
+        showToast('已点赞，感谢支持');
+      }
+      span.textContent=n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // 展开更多留言
+  var extraComments=[
+    {name:'吴念',initial:'吴',time:'2026-10-18',text:'观察到画面里的留白用得很讲究，人物偏左或偏右的安排让视线有方向感，这种细节非常耐看。'},
+    {name:'林拾',initial:'林',time:'2026-09-09',text:'流程说明写得很清楚，尤其是勘景和布光测试这两步，对第一次拍摄的人来说很有参考价值。'}
+  ];
+  var loadBtn=document.getElementById('loadComment');
+  loadBtn.addEventListener('click',function(){
+    var list=document.getElementById('commentList');
+    extraComments.forEach(function(c){
+      var item=document.createElement('div');
+      item.className='comment-item';
+      item.innerHTML='<div class="avatar" aria-hidden="true">'+c.initial+'</div><div><div class="who">'+c.name+'<span class="time">'+c.time+'</span></div><p>'+c.text+'</p></div>';
+      list.appendChild(item);
+    });
+    loadBtn.disabled=true;
+    loadBtn.textContent='已显示全部留言';
+    loadBtn.style.opacity='.6';
+    showToast('已展开更多留言');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 投稿弹窗
+  var modal=document.getElementById('submitModal');
+  function openModal(){modal.classList.add('show');}
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('openSubmit').addEventListener('click',function(e){e.preventDefault();openModal();});
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('投稿已提交，我们会尽快回复');
+    this.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
